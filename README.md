@@ -23,7 +23,7 @@ Add your live link here after deployment:
 - HTML5
 - CSS3
 - JavaScript (Vanilla)
-
+- python
 
 ## Project Structure
 - `index.html` — Main website file
